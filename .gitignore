@@ -1,0 +1,17 @@
+# 編譯產物：g++ 產生的執行檔沒有副檔名，
+# 因此忽略所有「沒有副檔名」的檔案，但保留資料夾與有副檔名的檔案。
+*
+!*/
+!*.*
+a.out
+*.o
+*.dSYM/
+
+# 13-testing 每次執行測試重新產生的檔案
+13-testing/actual_*.txt
+13-testing/invalid_stdout.txt
+13-testing/invalid_stderr.txt
+13-testing/report.txt
+
+# macOS（放在 !*.* 之後，才不會被重新納入）
+.DS_Store
