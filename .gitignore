@@ -15,3 +15,6 @@ a.out
 
 # macOS（放在 !*.* 之後，才不會被重新納入）
 .DS_Store
+
+# 學生專題每次執行都會覆寫的報告
+12-student-project/report.txt
