@@ -9,9 +9,10 @@
 - [ ] [**第 66 課：用固定輸入比對程式輸出**](lesson-66.md) — 從檔案導入輸入，以 `diff` 比對預期輸出、畫面輸出與報告；練習：[empty_input.txt](empty_input.txt)、[expected_empty.txt](expected_empty.txt)。
 - [ ] [**第 67 課：把輸出比對加入測試腳本**](lesson-67.md) — 在既有 `run_tests.sh` 中加入固定輸入與兩次 `diff`，讓測試失敗時不會印出成功訊息。
 - [ ] [**第 68 課：測試預期會失敗的輸入**](lesson-68.md) — 以 `101` 分檢查非零結束狀態、`std::cerr` 的錯誤訊息，以及舊報告未被覆寫。測試資料：[invalid_input.txt](invalid_input.txt)、[expected_error.txt](expected_error.txt)。
+- [ ] [**第 69 課：用多位學生的固定輸入測試完整報告**](lesson-69.md) — 一筆輸入同時涵蓋同分排序、偶數人中位數、不及格名單與 `0` 人的等第；先手算預期報告，再加入 `run_tests.sh` 第 68 課測試之後。測試資料：[students_input.txt](students_input.txt)、[expected_students.txt](expected_students.txt)。
 
 本章練習從專案根目錄進入 `13-testing/` 後編譯；不需修改學生專題的程式。
 
-`*_input.txt` 與 `expected_*.txt` 是可重複使用的測試資料；`actual_empty.txt`、`invalid_stdout.txt`、`invalid_stderr.txt`、測試產生的 `report.txt` 與執行檔是執行產物，不需上傳。
+`*_input.txt` 與 `expected_*.txt` 是可重複使用的測試資料；`actual_empty.txt`、`actual_students.txt`、`invalid_stdout.txt`、`invalid_stderr.txt`、測試產生的 `report.txt` 與執行檔是執行產物，不需上傳。
 
 [返回總索引](../README.md)
